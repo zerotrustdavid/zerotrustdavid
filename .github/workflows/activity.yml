@@ -1,0 +1,45 @@
+# Redraws the contributions panel on the profile once a week, and whenever the
+# drawing code changes. It reads GitHub's public contribution calendar with the
+# repository's own token, and writes only assets/activity-*.svg.
+name: Activity panel
+
+on:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+  push:
+    paths:
+      - "tools/**"
+      - ".github/workflows/activity.yml"
+
+permissions: {}
+
+concurrency:
+  group: activity-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Check out
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: git clone --depth 1 --branch "$GITHUB_REF_NAME" "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" repo
+
+      - name: Draw the panel
+        working-directory: repo
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -I tools/activity.py "$GITHUB_REPOSITORY_OWNER" assets
+
+      - name: Commit if it changed
+        working-directory: repo
+        run: |
+          git add assets/activity-dark.svg assets/activity-light.svg
+          if git diff --cached --quiet; then echo "No change."; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Redraw the contributions panel"
+          git push origin "HEAD:$GITHUB_REF_NAME"
