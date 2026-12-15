@@ -101,7 +101,15 @@ def render(theme, weeks, totals, busiest, today, atlas):
     step = (x1 - x0) / max(n, 1)
     bw = min(8.0, step * 0.6)
     top = max(totals) if totals and max(totals) > 0 else 1
-    g = [f'<defs><linearGradient id="bar-{theme}" x1="0" y1="0" x2="0" y2="1">'
+    # The bars rise once when the image loads, left to right, then stay still.
+    # The rule sits inside prefers-reduced-motion: no-preference, so anyone who
+    # has asked for less motion sees the finished chart straight away.
+    g = ['<style>@media (prefers-reduced-motion:no-preference){'
+         '.b{transform-box:fill-box;transform-origin:50% 100%;animation:rise .9s cubic-bezier(.2,.7,.2,1) both}'
+         '.f{animation:fade 1.2s ease-out .6s both}'
+         '@keyframes rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}'
+         '@keyframes fade{from{opacity:0}to{opacity:1}}}</style>']
+    g += [f'<defs><linearGradient id="bar-{theme}" x1="0" y1="0" x2="0" y2="1">'
          f'<stop offset="0" stop-color="{t["signal"]}" stop-opacity="1"/>'
          f'<stop offset="1" stop-color="{t["signal"]}" stop-opacity="0.35"/></linearGradient></defs>']
     last_label = -1e9
@@ -109,8 +117,8 @@ def render(theme, weeks, totals, busiest, today, atlas):
         cx = x0 + step * (i + 0.5)
         if v > 0:
             h = max(4.0, (y1 - y0 - 6) * v / top)
-            g.append(f'<rect x="{num(cx - bw / 2)}" y="{num(y1 - h)}" width="{num(bw)}" height="{num(h)}" '
-                     f'rx="{num(bw / 2)}" fill="url(#bar-{theme})"/>')
+            g.append(f'<rect class="b" style="animation-delay:{i * 22}ms" x="{num(cx - bw / 2)}" y="{num(y1 - h)}" '
+                     f'width="{num(bw)}" height="{num(h)}" rx="{num(bw / 2)}" fill="url(#bar-{theme})"/>')
         else:
             g.append(f'<circle cx="{num(cx)}" cy="{num(y1 - 2)}" r="1.6" fill="{t["line"]}" fill-opacity="{num(min(t["line_op"] * 4, 0.6))}"/>')
         first = days[0]["date"]
@@ -120,14 +128,15 @@ def render(theme, weeks, totals, busiest, today, atlas):
             last_label = cx
     total = sum(totals)
     sx = L["stats_x"]
-    g.append(T.draw(f"{total:,}", 32, sx, 128, t["text"], -0.02))
-    g.append(T.draw(f"{max(totals):,}", 32, sx, 204, t["text"], -0.02))
+    figures = [T.draw(f"{total:,}", 32, sx, 128, t["text"], -0.02),
+               T.draw(f"{max(totals):,}", 32, sx, 204, t["text"], -0.02)]
     if busiest:
         y, m = busiest[0].split("-")
         label = f"{MONTHS[int(m) - 1]} {y}"
     else:
         label = "NONE YET"
-    g.append(T.draw(label, 26, sx, 278, t["text"], 0.0))
+    figures.append(T.draw(label, 26, sx, 278, t["text"], 0.0))
+    g.append(f'<g class="f">{"".join(figures)}</g>')
     g.append(T.draw(f"UPDATED {today.day} {MONTHS[today.month - 1]} {today.year}", 11, x1, 80, t["text3"], 0.14, "end"))
     with open(os.path.join(HERE, f"activity-frame-{theme}.svg"), encoding="utf-8") as fh:
         frame = fh.read()
