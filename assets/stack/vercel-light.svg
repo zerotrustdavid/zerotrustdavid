@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="88" viewBox="0 0 360 88" role="img" aria-label="Vercel"><title>Vercel</title><defs>
+<filter id="frost" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+  <feGaussianBlur stdDeviation="6"/>
+  <feColorMatrix type="saturate" values="1.15"/>
+</filter>
+<filter id="frost-edge" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+  <feGaussianBlur stdDeviation="2.5"/>
+  <feColorMatrix type="saturate" values="1.3499999999999999"/>
+</filter>
+<filter id="soft" x="-40%" y="-40%" width="180%" height="200%">
+  <feGaussianBlur stdDeviation="22"/>
+</filter>
+<filter id="soft-sm" x="-60%" y="-60%" width="220%" height="240%">
+  <feGaussianBlur stdDeviation="4"/>
+</filter>
+<filter id="band" x="-10%" y="-10%" width="120%" height="120%">
+  <feGaussianBlur stdDeviation="5"/>
+</filter>
+<linearGradient id="base-t" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#F4F7FC"/><stop offset="1" stop-color="#DCE6F4"/>
+</linearGradient>
+<pattern id="dots-t" width="24" height="24" patternUnits="userSpaceOnUse">
+  <circle cx="12" cy="12" r="0.9" fill="#1F4A86" fill-opacity="0.1"/>
+</pattern>
+<linearGradient id="sig-t" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#1F7FD6" stop-opacity="0"/>
+  <stop offset="0.7" stop-color="#1F7FD6" stop-opacity="0.9"/>
+  <stop offset="1" stop-color="#1F7FD6" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="bloom-t-0" gradientUnits="userSpaceOnUse" cx="40" cy="0" r="160">
+  <stop offset="0" stop-color="#2F7BE0" stop-opacity="0.36"/>
+  <stop offset="0.5" stop-color="#2F7BE0" stop-opacity="0.1"/>
+  <stop offset="1" stop-color="#2F7BE0" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="bloom-t-1" gradientUnits="userSpaceOnUse" cx="340" cy="88" r="160">
+  <stop offset="0" stop-color="#2EB3E6" stop-opacity="0.22"/>
+  <stop offset="0.5" stop-color="#2EB3E6" stop-opacity="0.1"/>
+  <stop offset="1" stop-color="#2EB3E6" stop-opacity="0"/>
+</radialGradient><g id="scene"><rect x="-80" y="-80" width="520" height="248" fill="url(#base-t)"/>
+<rect x="-80" y="-80" width="520" height="248" fill="url(#bloom-t-0)"/>
+<rect x="-80" y="-80" width="520" height="248" fill="url(#bloom-t-1)"/>
+<rect width="360" height="88" fill="url(#dots-t)"/></g>
+<clipPath id="clip-tile"><rect x="4" y="6" width="352" height="74" rx="37"/></clipPath>
+<mask id="edge-tile" maskUnits="userSpaceOnUse" x="-16" y="-14" width="392" height="114">
+  <rect x="4" y="6" width="352" height="74" rx="37" fill="none" stroke="#fff" stroke-width="12" filter="url(#band)"/>
+</mask>
+<linearGradient id="tint-tile" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.66"/>
+  <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.4"/>
+</linearGradient>
+<radialGradient id="sheen-tile" gradientUnits="userSpaceOnUse" cx="67.4" cy="6" r="264" gradientTransform="translate(67.4 6) scale(1 0.55) translate(-67.4 -6)">
+  <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/>
+  <stop offset="0.55" stop-color="#FFFFFF" stop-opacity="0.1"/>
+  <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="rim-tile" gradientUnits="userSpaceOnUse" x1="4" y1="6" x2="215.2" y2="109.6">
+  <stop offset="0" stop-color="#FFFFFF" stop-opacity="1.0"/>
+  <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0.45"/>
+  <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.7"/>
+</linearGradient><clipPath id="tclip"><rect x="4" y="6" width="352" height="74" rx="37.0"/></clipPath></defs><g clip-path="url(#tclip)"><use href="#scene"/></g><rect x="7" y="10" width="346" height="72" rx="37" fill="#0F1B2D" fill-opacity="0.1" filter="url(#soft-sm)"/>
+<g clip-path="url(#clip-tile)"><use href="#scene" transform="translate(180 43) scale(1.04) translate(-180 -43)" filter="url(#frost)"/><g mask="url(#edge-tile)"><use href="#scene" transform="translate(180 43) scale(1.12) translate(-180 -43)" filter="url(#frost-edge)"/></g><rect x="4" y="6" width="352" height="74" rx="37" fill="url(#tint-tile)"/><rect x="4" y="6" width="352" height="74" rx="37" fill="url(#sheen-tile)"/></g>
+<rect x="4.8" y="6.8" width="350.5" height="72.5" rx="36.2" fill="none" stroke="url(#rim-tile)" stroke-width="1.5"/>
+<rect x="6.2" y="8.2" width="347.5" height="69.5" rx="34.8" fill="none" stroke="#0F1B2D" stroke-opacity="0.1" stroke-width="1"/><circle cx="44" cy="43" r="25" fill="#FFFFFF" fill-opacity="0.5" stroke="#1F4A86" stroke-opacity="0.3"/><g transform="translate(29 28) scale(1.2500)" fill="#0F1B2D"><path d="m12 1.608 12 20.784H0Z" fill-rule="nonzero"/></g><path d="M93.6 52H90.8L84.5 33.2H87L90.1 42.7L92.2 49.7H92.3L94.4 42.7L97.6 33.2H99.9ZM107.2 52.3Q105.3 52.3 103.9 51.4Q102.5 50.5 101.7 48.9Q100.9 47.2 100.9 45Q100.9 42.8 101.7 41.2Q102.5 39.6 103.9 38.6Q105.3 37.7 107.2 37.7Q109 37.7 110.4 38.6Q111.7 39.5 112.5 41Q113.2 42.6 113.2 44.5V45.6H103.2V46.2Q103.2 48 104.3 49.2Q105.4 50.4 107.3 50.4Q108.6 50.4 109.6 49.8Q110.6 49.2 111.1 48L112.7 49.1Q112 50.5 110.6 51.4Q109.1 52.3 107.2 52.3ZM107.2 39.6Q106 39.6 105.1 40.1Q104.2 40.6 103.7 41.6Q103.2 42.5 103.2 43.8V44H110.9V43.7Q110.9 42.4 110.4 41.5Q109.9 40.6 109.1 40.1Q108.3 39.6 107.2 39.6ZM118.9 52H116.8V38.1H118.9V40.6H119Q119.3 40 119.8 39.4Q120.3 38.8 121.1 38.4Q121.9 38.1 123.1 38.1H123.9V40.2H122.6Q121.5 40.2 120.6 40.5Q119.8 40.8 119.4 41.4Q118.9 41.9 118.9 42.5ZM131.7 52.3Q128.8 52.3 127.1 50.4Q125.5 48.4 125.5 45Q125.5 41.7 127.1 39.7Q128.8 37.7 131.7 37.7Q133.8 37.7 135.1 38.7Q136.3 39.6 136.9 41L135.1 41.9Q134.7 40.8 133.9 40.3Q133 39.7 131.7 39.7Q129.8 39.7 128.8 40.8Q127.8 42 127.8 43.8V46.2Q127.8 48 128.8 49.2Q129.8 50.4 131.7 50.4Q133 50.4 134 49.8Q134.9 49.2 135.5 48L137.1 49Q136.4 50.5 135 51.4Q133.7 52.3 131.7 52.3ZM145.2 52.3Q143.3 52.3 141.9 51.4Q140.5 50.5 139.7 48.9Q138.9 47.2 138.9 45Q138.9 42.8 139.7 41.2Q140.5 39.6 141.9 38.6Q143.3 37.7 145.2 37.7Q147 37.7 148.4 38.6Q149.7 39.5 150.5 41Q151.2 42.6 151.2 44.5V45.6H141.2V46.2Q141.2 48 142.3 49.2Q143.4 50.4 145.3 50.4Q146.6 50.4 147.6 49.8Q148.6 49.2 149.2 48L150.7 49.1Q150 50.5 148.6 51.4Q147.2 52.3 145.2 52.3ZM145.2 39.6Q144 39.6 143.1 40.1Q142.2 40.6 141.7 41.6Q141.2 42.5 141.2 43.8V44H148.9V43.7Q148.9 42.4 148.4 41.5Q148 40.6 147.1 40.1Q146.3 39.6 145.2 39.6ZM159 52H157.1Q156 52 155.4 51.4Q154.8 50.7 154.8 49.8V32H156.9V50.1H159Z" fill="#0F1B2D"/><path d="M0 10 L10 0 M3 0 H10 V7" transform="translate(320 37) scale(0.9)" stroke="#1F7FD6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.8"/></svg>

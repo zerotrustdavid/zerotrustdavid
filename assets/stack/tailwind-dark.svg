@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="88" viewBox="0 0 360 88" role="img" aria-label="Tailwind CSS"><title>Tailwind CSS</title><defs>
+<filter id="frost" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+  <feGaussianBlur stdDeviation="6"/>
+  <feColorMatrix type="saturate" values="1.35"/>
+</filter>
+<filter id="frost-edge" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+  <feGaussianBlur stdDeviation="2.5"/>
+  <feColorMatrix type="saturate" values="1.55"/>
+</filter>
+<filter id="soft" x="-40%" y="-40%" width="180%" height="200%">
+  <feGaussianBlur stdDeviation="22"/>
+</filter>
+<filter id="soft-sm" x="-60%" y="-60%" width="220%" height="240%">
+  <feGaussianBlur stdDeviation="4"/>
+</filter>
+<filter id="band" x="-10%" y="-10%" width="120%" height="120%">
+  <feGaussianBlur stdDeviation="5"/>
+</filter>
+<linearGradient id="base-t" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#040811"/><stop offset="1" stop-color="#0A1426"/>
+</linearGradient>
+<pattern id="dots-t" width="24" height="24" patternUnits="userSpaceOnUse">
+  <circle cx="12" cy="12" r="0.9" fill="#8FB4FF" fill-opacity="0.1"/>
+</pattern>
+<linearGradient id="sig-t" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#5FD4FF" stop-opacity="0"/>
+  <stop offset="0.7" stop-color="#5FD4FF" stop-opacity="0.9"/>
+  <stop offset="1" stop-color="#5FD4FF" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="bloom-t-0" gradientUnits="userSpaceOnUse" cx="40" cy="0" r="160">
+  <stop offset="0" stop-color="#2F7BE0" stop-opacity="0.72"/>
+  <stop offset="0.5" stop-color="#2F7BE0" stop-opacity="0.3"/>
+  <stop offset="1" stop-color="#2F7BE0" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="bloom-t-1" gradientUnits="userSpaceOnUse" cx="340" cy="88" r="160">
+  <stop offset="0" stop-color="#2EC4F0" stop-opacity="0.3"/>
+  <stop offset="0.5" stop-color="#2EC4F0" stop-opacity="0.1"/>
+  <stop offset="1" stop-color="#2EC4F0" stop-opacity="0"/>
+</radialGradient><g id="scene"><rect x="-80" y="-80" width="520" height="248" fill="url(#base-t)"/>
+<rect x="-80" y="-80" width="520" height="248" fill="url(#bloom-t-0)"/>
+<rect x="-80" y="-80" width="520" height="248" fill="url(#bloom-t-1)"/>
+<rect width="360" height="88" fill="url(#dots-t)"/></g>
+<clipPath id="clip-tile"><rect x="4" y="6" width="352" height="74" rx="37"/></clipPath>
+<mask id="edge-tile" maskUnits="userSpaceOnUse" x="-16" y="-14" width="392" height="114">
+  <rect x="4" y="6" width="352" height="74" rx="37" fill="none" stroke="#fff" stroke-width="12" filter="url(#band)"/>
+</mask>
+<linearGradient id="tint-tile" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.11"/>
+  <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.035"/>
+</linearGradient>
+<radialGradient id="sheen-tile" gradientUnits="userSpaceOnUse" cx="67.4" cy="6" r="264" gradientTransform="translate(67.4 6) scale(1 0.55) translate(-67.4 -6)">
+  <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.2"/>
+  <stop offset="0.55" stop-color="#FFFFFF" stop-opacity="0"/>
+  <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="rim-tile" gradientUnits="userSpaceOnUse" x1="4" y1="6" x2="215.2" y2="109.6">
+  <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.7"/>
+  <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0.08"/>
+  <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.3"/>
+</linearGradient><clipPath id="tclip"><rect x="4" y="6" width="352" height="74" rx="37.0"/></clipPath></defs><g clip-path="url(#tclip)"><use href="#scene"/></g><g clip-path="url(#clip-tile)"><use href="#scene" transform="translate(180 43) scale(1.04) translate(-180 -43)" filter="url(#frost)"/><g mask="url(#edge-tile)"><use href="#scene" transform="translate(180 43) scale(1.12) translate(-180 -43)" filter="url(#frost-edge)"/></g><rect x="4" y="6" width="352" height="74" rx="37" fill="url(#tint-tile)"/><rect x="4" y="6" width="352" height="74" rx="37" fill="url(#sheen-tile)"/></g>
+<rect x="4.8" y="6.8" width="350.5" height="72.5" rx="36.2" fill="none" stroke="url(#rim-tile)" stroke-width="1.5"/>
+<rect x="6.2" y="8.2" width="347.5" height="69.5" rx="34.8" fill="none" stroke="#000000" stroke-opacity="0.3" stroke-width="1"/><circle cx="44" cy="43" r="25" fill="#FFFFFF" fill-opacity="0.06" stroke="#8FB4FF" stroke-opacity="0.3"/><g transform="translate(29 28) scale(1.2500)" fill="#F1F5FB"><path d="M12.001,4.8c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 C13.666,10.618,15.027,12,18.001,12c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C16.337,6.182,14.976,4.8,12.001,4.8z M6.001,12c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 c1.177,1.194,2.538,2.576,5.512,2.576c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C10.337,13.382,8.976,12,6.001,12z" fill-rule="nonzero"/></g><path d="M98.8 35.2H92.9V52H90.6V35.2H84.6V33.2H98.8ZM111.2 52H110Q109.1 52 108.6 51.6Q108 51.3 107.8 50.6Q107.6 50.2 107.6 49.7H107.4Q107 51 105.9 51.7Q104.9 52.3 103.4 52.3Q101.2 52.3 100 51.2Q98.7 50.1 98.7 48.1Q98.7 46.8 99.4 45.9Q100 45 101.3 44.5Q102.7 44 104.7 44H107.4V42.7Q107.4 41.2 106.6 40.4Q105.8 39.6 104.1 39.6Q102.9 39.6 102 40.2Q101.2 40.7 100.6 41.7L99.3 40.5Q99.9 39.4 101.1 38.6Q102.4 37.7 104.2 37.7Q106.8 37.7 108.2 39Q109.6 40.2 109.6 42.4V50.1H111.2ZM107.4 45.7H104.6Q102.7 45.7 101.9 46.2Q101 46.7 101 47.8V48.3Q101 49.4 101.8 49.9Q102.5 50.5 103.8 50.5Q104.8 50.5 105.7 50.2Q106.5 49.8 107 49.2Q107.4 48.7 107.4 48ZM115.3 34.8Q114.7 34.8 114.3 34.5Q114 34.1 114 33.6V33.2Q114 32.7 114.3 32.4Q114.7 32 115.3 32Q116 32 116.4 32.4Q116.7 32.7 116.7 33.2V33.6Q116.7 34.1 116.4 34.5Q116 34.8 115.3 34.8ZM114.3 52V38.1H116.4V52ZM125.2 52H123.3Q122.2 52 121.6 51.4Q121 50.7 121 49.8V32H123.2V50.1H125.2ZM130.5 52 126.8 38.1H128.9L130.4 44.1L131.8 50.2H131.9L133.6 44.1L135.4 38.1H137.3L139.1 44.1L140.8 50.2H140.9L142.3 44.1L143.8 38.1H145.8L142.1 52H139.5L137.5 45.3L136.3 41.1H136.2L135.1 45.3L133.1 52ZM150 34.8Q149.4 34.8 149 34.5Q148.7 34.1 148.7 33.6V33.2Q148.7 32.7 149 32.4Q149.4 32 150 32Q150.7 32 151.1 32.4Q151.4 32.7 151.4 33.2V33.6Q151.4 34.1 151.1 34.5Q150.7 34.8 150 34.8ZM149 52V38.1H151.1V52ZM157.9 52H155.7V38.1H157.9V40.3H158Q158.5 39.1 159.4 38.4Q160.4 37.7 161.9 37.7Q164.1 37.7 165.3 39.1Q166.6 40.5 166.6 43.1V52H164.4V43.4Q164.4 41.6 163.6 40.6Q162.8 39.7 161.3 39.7Q160.4 39.7 159.6 40Q158.8 40.3 158.4 40.8Q157.9 41.4 157.9 42.3ZM180 52V49.7H179.8Q179.2 51 178.2 51.7Q177.2 52.3 175.8 52.3Q174 52.3 172.8 51.4Q171.5 50.5 170.8 48.9Q170.1 47.2 170.1 45Q170.1 42.8 170.8 41.2Q171.5 39.5 172.8 38.6Q174 37.7 175.8 37.7Q177.2 37.7 178.3 38.4Q179.3 39 179.8 40.3H180V32H182.1V52ZM176.4 50.4Q177.4 50.4 178.2 50Q179 49.7 179.5 49.1Q180 48.4 180 47.5V42.4Q180 41.6 179.5 41Q179 40.4 178.2 40Q177.4 39.7 176.4 39.7Q174.6 39.7 173.5 40.8Q172.4 42 172.4 43.8V46.2Q172.4 48.1 173.5 49.2Q174.6 50.4 176.4 50.4ZM199.9 52.3Q197.6 52.3 195.9 51.2Q194.2 50.1 193.3 48Q192.4 45.8 192.4 42.7Q192.4 39.5 193.3 37.3Q194.2 35.1 195.9 34Q197.6 32.8 199.9 32.8Q202.3 32.8 203.9 33.9Q205.5 35 206.4 37L204.6 38.1Q204 36.6 202.9 35.7Q201.7 34.9 199.9 34.9Q197.5 34.9 196.1 36.6Q194.8 38.4 194.8 41.3V44.1Q194.8 47 196.1 48.6Q197.5 50.3 199.9 50.3Q201.7 50.3 203 49.4Q204.2 48.4 204.7 46.9L206.6 48Q205.7 50 204 51.2Q202.3 52.3 199.9 52.3ZM215.4 52.3Q213.1 52.3 211.5 51.4Q209.8 50.6 208.7 49L210.4 47.6Q211.4 48.9 212.6 49.6Q213.8 50.3 215.4 50.3Q217.5 50.3 218.5 49.4Q219.6 48.4 219.6 46.8Q219.6 45.9 219.2 45.2Q218.9 44.6 218.1 44.2Q217.4 43.8 216.1 43.5L214.6 43.2Q212.9 42.8 211.7 42.1Q210.5 41.5 209.9 40.4Q209.3 39.4 209.3 38Q209.3 36.3 210 35.2Q210.8 34 212.2 33.4Q213.7 32.8 215.5 32.8Q217.6 32.8 219.1 33.6Q220.7 34.4 221.7 35.9L220 37.1Q219.3 36.1 218.1 35.4Q217 34.8 215.4 34.8Q213.6 34.8 212.5 35.6Q211.5 36.4 211.5 37.9Q211.5 38.8 211.9 39.4Q212.3 40 213.1 40.4Q213.8 40.8 215 41L216.6 41.4Q218.4 41.8 219.6 42.5Q220.7 43.2 221.3 44.2Q221.8 45.2 221.8 46.7Q221.8 48.4 221.1 49.7Q220.3 50.9 218.8 51.6Q217.4 52.3 215.4 52.3ZM230.8 52.3Q228.5 52.3 226.9 51.4Q225.2 50.6 224.1 49L225.8 47.6Q226.8 48.9 228 49.6Q229.2 50.3 230.9 50.3Q232.9 50.3 233.9 49.4Q235 48.4 235 46.8Q235 45.9 234.7 45.2Q234.3 44.6 233.5 44.2Q232.8 43.8 231.5 43.5L230 43.2Q228.3 42.8 227.1 42.1Q225.9 41.5 225.3 40.4Q224.7 39.4 224.7 38Q224.7 36.3 225.5 35.2Q226.2 34 227.7 33.4Q229.1 32.8 230.9 32.8Q233 32.8 234.6 33.6Q236.1 34.4 237.1 35.9L235.4 37.1Q234.7 36.1 233.6 35.4Q232.4 34.8 230.8 34.8Q229 34.8 228 35.6Q226.9 36.4 226.9 37.9Q226.9 38.8 227.3 39.4Q227.7 40 228.5 40.4Q229.3 40.8 230.4 41L232 41.4Q233.8 41.8 235 42.5Q236.1 43.2 236.7 44.2Q237.3 45.2 237.3 46.7Q237.3 48.4 236.5 49.7Q235.7 50.9 234.2 51.6Q232.8 52.3 230.8 52.3Z" fill="#F1F5FB"/><path d="M0 10 L10 0 M3 0 H10 V7" transform="translate(320 37) scale(0.9)" stroke="#5FD4FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.8"/></svg>
