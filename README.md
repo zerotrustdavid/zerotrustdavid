@@ -48,7 +48,7 @@ I design and harden cloud environments, put security gates into delivery pipelin
 </a>
 
 <details>
-<summary><sub>How the contributions panel is drawn</sub></summary>
+<summary><b>How the Contributions Panel Is Drawn</b></summary>
 <br>
 
 Every Monday a workflow in this repository reads GitHub's public contribution calendar for this account, the same numbers GitHub shows below this README, and redraws the panel. The total covers the last 52 weeks; the busiest week and month are the highest totals in that window. Work in private repositories appears only as the anonymous counts GitHub itself publishes. Select the panel to read [the script](https://github.com/zerotrustdavid/zerotrustdavid/blob/main/tools/activity.py), which uses only the Python standard library.
@@ -77,14 +77,14 @@ Every Monday a workflow in this repository reads GitHub's public contribution ca
 </a>
 
 <details>
-<summary><sub>The same, as text</sub></summary>
+<summary><b>The Same, as Text</b></summary>
 <br>
 
-- **Cloud security and architecture:** AWS, Azure and GCP, Zero Trust architecture, IAM and Microsoft Entra ID.
-- **DevSecOps and CI/CD security:** Terraform, GitHub Actions security gates, dependency and vulnerability scanning with Snyk, secrets management.
-- **Security operations and SIEM engineering:** Splunk, Datadog, Microsoft Sentinel, CrowdStrike Falcon, detection engineering built on your own threat model.
-- **Compliance and governance:** ISO 27001 and SOC 2 readiness, audit preparation, continuous compliance monitoring with tools like Drata.
-- **Fractional security leadership:** architecture reviews, board-level risk reporting, vendor evaluation.
+- **Cloud Security and Architecture:** AWS, Azure and GCP, Zero Trust architecture, IAM and Microsoft Entra ID.
+- **DevSecOps and CI/CD Security:** Terraform, GitHub Actions security gates, dependency and vulnerability scanning with Snyk, secrets management.
+- **Security Operations and SIEM Engineering:** Splunk, Datadog, Microsoft Sentinel, CrowdStrike Falcon, detection engineering built on your own threat model.
+- **Compliance and Governance:** ISO 27001 and SOC 2 readiness, audit preparation, continuous compliance monitoring with tools like Drata.
+- **Fractional Security Leadership:** architecture reviews, board-level risk reporting, vendor evaluation.
 
 An engagement runs in four steps: **discover** the actual problem and agree the scope, **assess** the environment hands-on, **build or remediate** directly, then **sustain** it with handover, documentation and advice where it is needed.
 
@@ -94,7 +94,7 @@ An engagement runs in four steps: **discover** the actual problem and agree the 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/section-04-ecosystem-dark.svg">
-  <img alt="04 Technology ecosystem" src="./assets/section-04-ecosystem-light.svg" width="560">
+  <img alt="04 Technology Ecosystem" src="./assets/section-04-ecosystem-light.svg" width="560">
 </picture>
 
 <a href="#directory">
@@ -109,7 +109,7 @@ An engagement runs in four steps: **discover** the actual problem and agree the 
 Each entry below links to that technology's own documentation.
 
 <!-- stack:start -->
-#### Cloud and platforms
+#### Cloud and Platforms
 
 <sub>Where the workloads run, and the platforms my own products are deployed on.</sub>
 
@@ -120,7 +120,7 @@ Each entry below links to that technology's own documentation.
 <a href="https://developers.cloudflare.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/cloudflare-dark.svg"><img alt="Cloudflare" src="./assets/stack/cloudflare-light.svg" width="176"></picture></a>
 <a href="https://vercel.com/docs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/vercel-dark.svg"><img alt="Vercel" src="./assets/stack/vercel-light.svg" width="176"></picture></a>
 
-#### Identity and access
+#### Identity and Access
 
 <sub>Who and what may reach a resource, verified every time.</sub>
 
@@ -143,7 +143,7 @@ Each entry below links to that technology's own documentation.
 <a href="https://www.zaproxy.org/docs/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/zap-dark.svg"><img alt="OWASP ZAP" src="./assets/stack/zap-light.svg" width="176"></picture></a>
 <a href="https://learn.microsoft.com/azure/devops/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/azdo-dark.svg"><img alt="Azure DevOps" src="./assets/stack/azdo-light.svg" width="176"></picture></a>
 
-#### Detection and observability
+#### Detection and Observability
 
 <sub>SIEM content, endpoint telemetry and the signals behind them.</sub>
 
@@ -157,7 +157,7 @@ Each entry below links to that technology's own documentation.
 <a href="https://grafana.com/docs/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/grafana-dark.svg"><img alt="Grafana" src="./assets/stack/grafana-light.svg" width="176"></picture></a>
 <a href="https://prometheus.io/docs/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/prometheus-dark.svg"><img alt="Prometheus" src="./assets/stack/prometheus-light.svg" width="176"></picture></a>
 
-#### Governance and compliance
+#### Governance and Compliance
 
 <sub>Controls that leave their own audit trail.</sub>
 
@@ -169,7 +169,7 @@ Each entry below links to that technology's own documentation.
 <a href="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/gdpr-dark.svg"><img alt="UK GDPR" src="./assets/stack/gdpr-light.svg" width="176"></picture></a>
 <a href="https://drata.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/drata-dark.svg"><img alt="Drata" src="./assets/stack/drata-light.svg" width="176"></picture></a>
 
-#### Programming and automation
+#### Programming and Automation
 
 <sub>The languages I automate security work in.</sub>
 
@@ -180,7 +180,7 @@ Each entry below links to that technology's own documentation.
 <a href="https://www.typescriptlang.org/docs/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/typescript-dark.svg"><img alt="TypeScript" src="./assets/stack/typescript-light.svg" width="176"></picture></a>
 <a href="https://docs.n8n.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/n8n-dark.svg"><img alt="n8n" src="./assets/stack/n8n-light.svg" width="176"></picture></a>
 
-#### Product engineering
+#### Product Engineering
 
 <sub>What Invision Solutions and PayReckon are built, tested and shipped with.</sub>
 
@@ -193,7 +193,7 @@ Each entry below links to that technology's own documentation.
 <a href="https://resend.com/docs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/resend-dark.svg"><img alt="Resend" src="./assets/stack/resend-light.svg" width="176"></picture></a>
 
 <details>
-<summary><sub>Where this list comes from</sub></summary>
+<summary><b>Where This List Comes From</b></summary>
 <br>
 
 Each entry is backed by at least one of three sources: the services on the Invision Solutions website, hands-on client work, or code and configuration in my own repositories. Nothing is listed because it is merely common in the field, and no client is named. Links go to each technology's own documentation.
@@ -299,10 +299,10 @@ Icons are from Simple Icons (CC0) and Devicon (MIT); marks belong to their owner
   </picture>
 </a>
 
-**The problem.** A comparison between an umbrella company, a limited company and PAYE is only fair if the same income is taxed the same way in each. In the umbrella case the figures also depend on themselves.
+**The Problem.** A comparison between an umbrella company, a limited company and PAYE is only fair if the same income is taxed the same way in each. In the umbrella case the figures also depend on themselves.
 
 <details>
-<summary><b>The approach</b></summary>
+<summary><b>The Approach</b></summary>
 <br>
 
 - One tax engine sits behind all three calculators, so identical taxable income is taxed identically, and the calculators differ only where the tax treatment does.
@@ -312,7 +312,7 @@ Icons are from Simple Icons (CC0) and Devicon (MIT); marks belong to their owner
 
 </details>
 
-**The result.** Umbrella figures that reconcile to the penny against the assignment rate they came from, and three calculators that can be compared line for line.
+**The Result.** Umbrella figures that reconcile to the penny against the assignment rate they came from, and three calculators that can be compared line for line.
 
 <a name="connect"></a>
 
@@ -331,15 +331,15 @@ For an engagement, the [contact page](https://www.invisionsolutions.co.uk/contac
 <p align="center"><sub><a href="#top">Back to top</a></sub></p>
 
 <details>
-<summary><sub>How this profile is built</sub></summary>
+<summary><b>How This Profile Is Built</b></summary>
 <br>
 
 Every image here is an SVG generated by one script from a single set of design tokens, in a dark and a light version that GitHub picks to match your theme. The glass is drawn rather than simulated: each panel shows the scene behind it blurred and slightly magnified, with a refraction band at the edge, a tint, a specular sheen and a lit rim. The type is converted to outlines, so it renders the same everywhere.
 
-**What moves.** Signals travel along the hero's telemetry trace, the practice spine, the engagement steps, the PayReckon engine's connectors and the spokes of the technology ecosystem; the umbrella loop turns slowly; the contributions bars rise once when the page loads. The motion is CSS inside each image. Each image asks the browser to hold still when your system requests reduced motion; that works when an image is opened on its own, but browsers do not all pass the setting to pictures inside a page. Every image is complete without the motion.
+**What Moves.** Signals travel along the hero's telemetry trace, the practice spine, the engagement steps, the PayReckon engine's connectors and the spokes of the technology ecosystem; the umbrella loop turns slowly; the contributions bars rise once when the page loads. The motion is CSS inside each image. Each image asks the browser to hold still when your system requests reduced motion; that works when an image is opened on its own, but browsers do not all pass the setting to pictures inside a page. Every image is complete without the motion.
 
-**What you can select.** The links, the navigation row, the hero, the venture cards, the practice map and process, the engine diagram, the contributions panel, and every entry in the technology directory each lead somewhere, and the disclosures like this one open and close. That is the extent of it: GitHub shows these images as pictures, so nothing inside an image responds to the pointer, and there are no hover effects or scripts on this page.
+**What You Can Select.** The links, the navigation row, the hero, the venture cards, the practice map and process, the engine diagram, the contributions panel, and every entry in the technology directory each lead somewhere, and the disclosures like this one open and close. That is the extent of it: GitHub shows these images as pictures, so nothing inside an image responds to the pointer, and there are no hover effects or scripts on this page.
 
-**The one moving part behind the scenes.** A scheduled workflow in this repository reads GitHub's public contribution calendar once a week with the repository's own token, draws the bars and figures into a frame made by the same script, and commits the two images if they changed. It uses only the Python standard library and no third-party actions. Nothing on this page loads from an outside service.
+**The One Moving Part Behind the Scenes.** A scheduled workflow in this repository reads GitHub's public contribution calendar once a week with the repository's own token, draws the bars and figures into a frame made by the same script, and commits the two images if they changed. It uses only the Python standard library and no third-party actions. Nothing on this page loads from an outside service.
 
 </details>
