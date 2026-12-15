@@ -28,9 +28,9 @@ I design and harden cloud environments, put security gates into delivery pipelin
 
 | When | What I've been working on |
 | --- | --- |
-| Dec 2026 | **Invision Solutions website.** Redesigned in a dark Liquid Glass material. Every piece of text that sits on glass is contrast-checked against the glass's solid fallback, and CI fails if a light-theme rule creeps back in. |
-| Dec 2026 | **PayReckon 3.3.** A privacy notice, cookie policy, terms and accessibility statement, each describing what the site actually does. No calculated figure changed. |
-| Jul to Dec 2026 | **PayReckon releases.** 19 versions, from 0.1.0 on 15 July to 3.3.2 on 9 December, each recorded in its changelog. |
+| Dec&nbsp;2026 | **Invision Solutions website.** Redesigned in a dark Liquid Glass material. Every piece of text that sits on glass is contrast-checked against the glass's solid fallback, and CI fails if a light-theme rule creeps back in. |
+| Dec&nbsp;2026 | **PayReckon 3.3.** A privacy notice, cookie policy, terms and accessibility statement, each describing what the site actually does. No calculated figure changed. |
+| Jul to Dec&nbsp;2026 | **PayReckon releases.** 19 versions, from 0.1.0 on 15 July to 3.3.2 on 9 December, each recorded in its changelog. |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
