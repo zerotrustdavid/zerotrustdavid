@@ -119,10 +119,9 @@ def render(theme, weeks, totals, busiest, today, atlas):
             g.append(T.draw(MONTHS[int(first[5:7]) - 1], 11, cx, L["months_y"], t["text3"], 0.12, "middle"))
             last_label = cx
     total = sum(totals)
-    active = sum(1 for v in totals if v > 0)
     sx = L["stats_x"]
     g.append(T.draw(f"{total:,}", 32, sx, 128, t["text"], -0.02))
-    g.append(T.draw(f"{active} / {n}", 32, sx, 204, t["text"], -0.02))
+    g.append(T.draw(f"{max(totals):,}", 32, sx, 204, t["text"], -0.02))
     if busiest:
         y, m = busiest[0].split("-")
         label = f"{MONTHS[int(m) - 1]} {y}"
@@ -156,7 +155,7 @@ def main():
         svg = render(theme, weeks, totals, busiest, today, atlas)
         with open(os.path.join(out_dir, f"activity-{theme}.svg"), "w", encoding="utf-8") as fh:
             fh.write(svg)
-    print(f"{sum(totals)} contributions, {sum(1 for v in totals if v)} active weeks, busiest {busiest}")
+    print(f"{sum(totals)} contributions, busiest week {max(totals)}, busiest month {busiest}")
 
 
 if __name__ == "__main__":
