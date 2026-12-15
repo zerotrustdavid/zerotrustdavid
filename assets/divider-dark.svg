@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="End of profile"><title>End of profile</title><defs>
+<filter id="frost" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+  <feGaussianBlur stdDeviation="3"/>
+  <feColorMatrix type="saturate" values="1.35"/>
+</filter>
+<filter id="frost-edge" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+  <feGaussianBlur stdDeviation="1.5"/>
+  <feColorMatrix type="saturate" values="1.55"/>
+</filter>
+<filter id="soft" x="-40%" y="-40%" width="180%" height="200%">
+  <feGaussianBlur stdDeviation="22"/>
+</filter>
+<filter id="soft-sm" x="-60%" y="-60%" width="220%" height="240%">
+  <feGaussianBlur stdDeviation="4"/>
+</filter>
+<filter id="band" x="-10%" y="-10%" width="120%" height="120%">
+  <feGaussianBlur stdDeviation="5"/>
+</filter>
+<linearGradient id="base-d" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#040811"/><stop offset="1" stop-color="#0A1426"/>
+</linearGradient>
+<pattern id="dots-d" width="24" height="24" patternUnits="userSpaceOnUse">
+  <circle cx="12" cy="12" r="0.9" fill="#8FB4FF" fill-opacity="0.1"/>
+</pattern>
+<linearGradient id="sig-d" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#5FD4FF" stop-opacity="0"/>
+  <stop offset="0.7" stop-color="#5FD4FF" stop-opacity="0.9"/>
+  <stop offset="1" stop-color="#5FD4FF" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="bloom-d-0" gradientUnits="userSpaceOnUse" cx="20" cy="10" r="50">
+  <stop offset="0" stop-color="#2F7BE0" stop-opacity="0.9"/>
+  <stop offset="0.5" stop-color="#2F7BE0" stop-opacity="0.3"/>
+  <stop offset="1" stop-color="#2F7BE0" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="bloom-d-1" gradientUnits="userSpaceOnUse" cx="50" cy="60" r="40">
+  <stop offset="0" stop-color="#2EC4F0" stop-opacity="0.6"/>
+  <stop offset="0.5" stop-color="#2EC4F0" stop-opacity="0.2"/>
+  <stop offset="1" stop-color="#2EC4F0" stop-opacity="0"/>
+</radialGradient><g id="scene"><g transform="translate(568 0)"><rect x="-80" y="-80" width="224" height="224" fill="url(#base-d)"/>
+<rect x="-80" y="-80" width="224" height="224" fill="url(#bloom-d-0)"/>
+<rect x="-80" y="-80" width="224" height="224" fill="url(#bloom-d-1)"/>
+<rect width="64" height="64" fill="url(#dots-d)"/></g></g><linearGradient id="l" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#8FB4FF" stop-opacity="0"/>
+  <stop offset="1" stop-color="#8FB4FF" stop-opacity="0.35"/>
+</linearGradient>
+<linearGradient id="r" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#8FB4FF" stop-opacity="0.35"/>
+  <stop offset="1" stop-color="#8FB4FF" stop-opacity="0"/>
+</linearGradient>
+<clipPath id="well"><circle cx="600" cy="32" r="15"/></clipPath>
+<clipPath id="clip-gem"><rect x="585" y="17" width="30" height="30" rx="15"/></clipPath>
+<mask id="edge-gem" maskUnits="userSpaceOnUse" x="565" y="-3" width="70" height="70">
+  <rect x="585" y="17" width="30" height="30" rx="15" fill="none" stroke="#fff" stroke-width="12" filter="url(#band)"/>
+</mask>
+<linearGradient id="tint-gem" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.11"/>
+  <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.035"/>
+</linearGradient>
+<radialGradient id="sheen-gem" gradientUnits="userSpaceOnUse" cx="590.4" cy="17" r="22.5" gradientTransform="translate(590.4 17) scale(1 0.55) translate(-590.4 -17)">
+  <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.2"/>
+  <stop offset="0.55" stop-color="#FFFFFF" stop-opacity="0"/>
+  <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="rim-gem" gradientUnits="userSpaceOnUse" x1="585" y1="17" x2="603" y2="59">
+  <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.7"/>
+  <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0.08"/>
+  <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.3"/>
+</linearGradient></defs><rect x="120" y="31.5" width="460" height="1" fill="url(#l)"/><rect x="620" y="31.5" width="460" height="1" fill="url(#r)"/><circle cx="300" cy="32" r="2" fill="#5FD4FF" fill-opacity="0.6"/><circle cx="900" cy="32" r="2" fill="#5FD4FF" fill-opacity="0.6"/><g clip-path="url(#well)"><use href="#scene"/></g><g clip-path="url(#clip-gem)"><use href="#scene" transform="translate(600 32) scale(1.1) translate(-600 -32)" filter="url(#frost)"/><g mask="url(#edge-gem)"><use href="#scene" transform="translate(600 32) scale(1.25) translate(-600 -32)" filter="url(#frost-edge)"/></g><rect x="585" y="17" width="30" height="30" rx="15" fill="url(#tint-gem)"/><rect x="585" y="17" width="30" height="30" rx="15" fill="url(#sheen-gem)"/></g>
+<rect x="585.8" y="17.8" width="28.5" height="28.5" rx="14.2" fill="none" stroke="url(#rim-gem)" stroke-width="1.5"/>
+<rect x="587.2" y="19.2" width="25.5" height="25.5" rx="12.8" fill="none" stroke="#000000" stroke-opacity="0.3" stroke-width="1"/><circle cx="600" cy="32" r="3.2" fill="#F1F5FB"/></svg>
