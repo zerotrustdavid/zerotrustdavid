@@ -2,6 +2,8 @@
 
 <a href="https://www.invisionsolutions.co.uk">
   <picture>
+    <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="./assets/hero-mobile-dark.svg">
+    <source media="(max-width: 640px)" srcset="./assets/hero-mobile-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
     <img alt="Security Engineering, zerotrustdavid: cybersecurity, DevSecOps and cloud architecture. Invision Solutions, PayReckon, United Kingdom." src="./assets/hero-light.svg" width="100%">
   </picture>
