@@ -2,8 +2,6 @@
 
 <a href="https://www.invisionsolutions.co.uk">
   <picture>
-    <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/hero-mobile-dark.svg">
-    <source media="(max-width: 767px)" srcset="./assets/hero-mobile-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
     <img alt="Security Engineering, zerotrustdavid: cybersecurity, DevSecOps and cloud architecture. Invision Solutions, PayReckon, United Kingdom." src="./assets/hero-light.svg" width="100%">
   </picture>
@@ -44,8 +42,6 @@ I design and harden cloud environments, put security gates into delivery pipelin
 
 <a href="https://github.com/zerotrustdavid/zerotrustdavid/blob/main/tools/activity.py">
   <picture>
-    <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/activity-mobile-dark.svg">
-    <source media="(max-width: 767px)" srcset="./assets/activity-mobile-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
     <img alt="Contributions over the last 52 weeks, from GitHub's public contribution calendar, redrawn weekly. Select to see the code that draws it." src="./assets/activity-light.svg" width="100%">
   </picture>
@@ -68,8 +64,6 @@ Every Monday a workflow in this repository reads GitHub's public contribution ca
 
 <a href="https://www.invisionsolutions.co.uk/services">
   <picture>
-    <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/practice-mobile-dark.svg">
-    <source media="(max-width: 767px)" srcset="./assets/practice-mobile-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/practice-dark.svg">
     <img alt="Practice areas, from code to boardroom. Platform: cloud security and architecture across AWS, Azure and GCP, Entra ID and Zero Trust. Pipeline: DevSecOps and CI/CD security with Terraform, GitHub Actions and Snyk. Detection: security operations and SIEM with Splunk, Sentinel, Datadog and CrowdStrike. Evidence: compliance and governance for ISO 27001 and SOC 2, with Drata. Decisions: fractional security leadership, architecture reviews, board risk reporting and vendor evaluation. My own products ship with TypeScript, Next.js, Tailwind CSS, Vitest, Playwright, GitHub Actions and Vercel." src="./assets/practice-light.svg" width="100%">
   </picture>
@@ -77,8 +71,6 @@ Every Monday a workflow in this repository reads GitHub's public contribution ca
 
 <a href="https://www.invisionsolutions.co.uk/approach">
   <picture>
-    <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/process-mobile-dark.svg">
-    <source media="(max-width: 767px)" srcset="./assets/process-mobile-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/process-dark.svg">
     <img alt="How an engagement runs: 1 Discover, 2 Assess, 3 Build or remediate, 4 Sustain." src="./assets/process-light.svg" width="100%">
   </picture>
@@ -107,8 +99,6 @@ An engagement runs in four steps: **discover** the actual problem and agree the 
 
 <a href="#directory">
   <picture>
-    <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/ecosystem-mobile-dark.svg">
-    <source media="(max-width: 767px)" srcset="./assets/ecosystem-mobile-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/ecosystem-dark.svg">
     <img alt="Technology ecosystem: seven domains on an orbit around a security engineering core: cloud and platforms, identity and access, DevSecOps and CI/CD, detection and observability, governance and compliance, programming and automation, and product engineering. Every technology is listed, with a link, in the directory below." src="./assets/ecosystem-light.svg" width="100%">
   </picture>
@@ -121,86 +111,86 @@ Each entry below links to that technology's own documentation.
 <!-- stack:start -->
 #### Cloud and Platforms
 
-Where the workloads run, and the platforms my own products are deployed on.
+<sub>Where the workloads run, and the platforms my own products are deployed on.</sub>
 
-<a href="https://docs.aws.amazon.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/aws-dark.svg"><img alt="AWS" src="./assets/stack/aws-light.svg" width="200"></picture></a>
-<a href="https://learn.microsoft.com/azure/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/azure-dark.svg"><img alt="Microsoft Azure" src="./assets/stack/azure-light.svg" width="200"></picture></a>
-<a href="https://cloud.google.com/docs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/gcp-dark.svg"><img alt="Google Cloud" src="./assets/stack/gcp-light.svg" width="200"></picture></a>
-<a href="https://kubernetes.io/docs/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/k8s-dark.svg"><img alt="Kubernetes" src="./assets/stack/k8s-light.svg" width="200"></picture></a>
-<a href="https://developers.cloudflare.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/cloudflare-dark.svg"><img alt="Cloudflare" src="./assets/stack/cloudflare-light.svg" width="200"></picture></a>
-<a href="https://vercel.com/docs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/vercel-dark.svg"><img alt="Vercel" src="./assets/stack/vercel-light.svg" width="200"></picture></a>
+<a href="https://docs.aws.amazon.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/aws-dark.svg"><img alt="AWS" src="./assets/stack/aws-light.svg" width="176"></picture></a>
+<a href="https://learn.microsoft.com/azure/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/azure-dark.svg"><img alt="Microsoft Azure" src="./assets/stack/azure-light.svg" width="176"></picture></a>
+<a href="https://cloud.google.com/docs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/gcp-dark.svg"><img alt="Google Cloud" src="./assets/stack/gcp-light.svg" width="176"></picture></a>
+<a href="https://kubernetes.io/docs/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/k8s-dark.svg"><img alt="Kubernetes" src="./assets/stack/k8s-light.svg" width="176"></picture></a>
+<a href="https://developers.cloudflare.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/cloudflare-dark.svg"><img alt="Cloudflare" src="./assets/stack/cloudflare-light.svg" width="176"></picture></a>
+<a href="https://vercel.com/docs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/vercel-dark.svg"><img alt="Vercel" src="./assets/stack/vercel-light.svg" width="176"></picture></a>
 
 #### Identity and Access
 
-Who and what may reach a resource, verified every time.
+<sub>Who and what may reach a resource, verified every time.</sub>
 
-<a href="https://csrc.nist.gov/pubs/sp/800/207/final"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/zt-dark.svg"><img alt="Zero Trust" src="./assets/stack/zt-light.svg" width="200"></picture></a>
-<a href="https://learn.microsoft.com/entra/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/entra-dark.svg"><img alt="Microsoft Entra ID" src="./assets/stack/entra-light.svg" width="200"></picture></a>
-<a href="https://learn.microsoft.com/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/ad-dark.svg"><img alt="Active Directory" src="./assets/stack/ad-light.svg" width="200"></picture></a>
-<a href="https://developer.hashicorp.com/vault/docs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/vault-dark.svg"><img alt="HashiCorp Vault" src="./assets/stack/vault-light.svg" width="200"></picture></a>
-<a href="https://learn.microsoft.com/azure/key-vault/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/keyvault-dark.svg"><img alt="Azure Key Vault" src="./assets/stack/keyvault-light.svg" width="200"></picture></a>
-<a href="https://oauth.net/2/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/oauth-dark.svg"><img alt="OAuth 2.0" src="./assets/stack/oauth-light.svg" width="200"></picture></a>
+<a href="https://csrc.nist.gov/pubs/sp/800/207/final"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/zt-dark.svg"><img alt="Zero Trust" src="./assets/stack/zt-light.svg" width="176"></picture></a>
+<a href="https://learn.microsoft.com/entra/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/entra-dark.svg"><img alt="Microsoft Entra ID" src="./assets/stack/entra-light.svg" width="176"></picture></a>
+<a href="https://learn.microsoft.com/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/ad-dark.svg"><img alt="Active Directory" src="./assets/stack/ad-light.svg" width="176"></picture></a>
+<a href="https://developer.hashicorp.com/vault/docs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/vault-dark.svg"><img alt="HashiCorp Vault" src="./assets/stack/vault-light.svg" width="176"></picture></a>
+<a href="https://learn.microsoft.com/azure/key-vault/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/keyvault-dark.svg"><img alt="Azure Key Vault" src="./assets/stack/keyvault-light.svg" width="176"></picture></a>
+<a href="https://oauth.net/2/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/oauth-dark.svg"><img alt="OAuth 2.0" src="./assets/stack/oauth-light.svg" width="176"></picture></a>
 
 #### DevSecOps and CI/CD
 
-Security gates in the pipeline, and infrastructure defined as code.
+<sub>Security gates in the pipeline, and infrastructure defined as code.</sub>
 
-<a href="https://docs.github.com/actions"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/actions-dark.svg"><img alt="GitHub Actions" src="./assets/stack/actions-light.svg" width="200"></picture></a>
-<a href="https://developer.hashicorp.com/terraform/docs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/terraform-dark.svg"><img alt="Terraform" src="./assets/stack/terraform-light.svg" width="200"></picture></a>
-<a href="https://docs.snyk.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/snyk-dark.svg"><img alt="Snyk" src="./assets/stack/snyk-light.svg" width="200"></picture></a>
-<a href="https://www.wiz.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/wiz-dark.svg"><img alt="Wiz" src="./assets/stack/wiz-light.svg" width="200"></picture></a>
-<a href="https://docs.checkmarx.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/checkmarx-dark.svg"><img alt="Checkmarx" src="./assets/stack/checkmarx-light.svg" width="200"></picture></a>
-<a href="https://www.zaproxy.org/docs/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/zap-dark.svg"><img alt="OWASP ZAP" src="./assets/stack/zap-light.svg" width="200"></picture></a>
-<a href="https://learn.microsoft.com/azure/devops/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/azdo-dark.svg"><img alt="Azure DevOps" src="./assets/stack/azdo-light.svg" width="200"></picture></a>
+<a href="https://docs.github.com/actions"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/actions-dark.svg"><img alt="GitHub Actions" src="./assets/stack/actions-light.svg" width="176"></picture></a>
+<a href="https://developer.hashicorp.com/terraform/docs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/terraform-dark.svg"><img alt="Terraform" src="./assets/stack/terraform-light.svg" width="176"></picture></a>
+<a href="https://docs.snyk.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/snyk-dark.svg"><img alt="Snyk" src="./assets/stack/snyk-light.svg" width="176"></picture></a>
+<a href="https://www.wiz.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/wiz-dark.svg"><img alt="Wiz" src="./assets/stack/wiz-light.svg" width="176"></picture></a>
+<a href="https://docs.checkmarx.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/checkmarx-dark.svg"><img alt="Checkmarx" src="./assets/stack/checkmarx-light.svg" width="176"></picture></a>
+<a href="https://www.zaproxy.org/docs/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/zap-dark.svg"><img alt="OWASP ZAP" src="./assets/stack/zap-light.svg" width="176"></picture></a>
+<a href="https://learn.microsoft.com/azure/devops/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/azdo-dark.svg"><img alt="Azure DevOps" src="./assets/stack/azdo-light.svg" width="176"></picture></a>
 
 #### Detection and Observability
 
-SIEM content, endpoint telemetry and the signals behind them.
+<sub>SIEM content, endpoint telemetry and the signals behind them.</sub>
 
-<a href="https://learn.microsoft.com/azure/sentinel/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/sentinel-dark.svg"><img alt="Microsoft Sentinel" src="./assets/stack/sentinel-light.svg" width="200"></picture></a>
-<a href="https://docs.splunk.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/splunk-dark.svg"><img alt="Splunk" src="./assets/stack/splunk-light.svg" width="200"></picture></a>
-<a href="https://docs.datadoghq.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/datadog-dark.svg"><img alt="Datadog" src="./assets/stack/datadog-light.svg" width="200"></picture></a>
-<a href="https://www.crowdstrike.com/platform/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/crowdstrike-dark.svg"><img alt="CrowdStrike Falcon" src="./assets/stack/crowdstrike-light.svg" width="200"></picture></a>
-<a href="https://learn.microsoft.com/azure/defender-for-cloud/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/defender-dark.svg"><img alt="Defender for Cloud" src="./assets/stack/defender-light.svg" width="200"></picture></a>
-<a href="https://attack.mitre.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/attack-dark.svg"><img alt="MITRE ATT&CK" src="./assets/stack/attack-light.svg" width="200"></picture></a>
-<a href="https://support.pagerduty.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/pagerduty-dark.svg"><img alt="PagerDuty" src="./assets/stack/pagerduty-light.svg" width="200"></picture></a>
-<a href="https://grafana.com/docs/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/grafana-dark.svg"><img alt="Grafana" src="./assets/stack/grafana-light.svg" width="200"></picture></a>
-<a href="https://prometheus.io/docs/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/prometheus-dark.svg"><img alt="Prometheus" src="./assets/stack/prometheus-light.svg" width="200"></picture></a>
+<a href="https://learn.microsoft.com/azure/sentinel/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/sentinel-dark.svg"><img alt="Microsoft Sentinel" src="./assets/stack/sentinel-light.svg" width="176"></picture></a>
+<a href="https://docs.splunk.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/splunk-dark.svg"><img alt="Splunk" src="./assets/stack/splunk-light.svg" width="176"></picture></a>
+<a href="https://docs.datadoghq.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/datadog-dark.svg"><img alt="Datadog" src="./assets/stack/datadog-light.svg" width="176"></picture></a>
+<a href="https://www.crowdstrike.com/platform/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/crowdstrike-dark.svg"><img alt="CrowdStrike Falcon" src="./assets/stack/crowdstrike-light.svg" width="176"></picture></a>
+<a href="https://learn.microsoft.com/azure/defender-for-cloud/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/defender-dark.svg"><img alt="Defender for Cloud" src="./assets/stack/defender-light.svg" width="176"></picture></a>
+<a href="https://attack.mitre.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/attack-dark.svg"><img alt="MITRE ATT&CK" src="./assets/stack/attack-light.svg" width="176"></picture></a>
+<a href="https://support.pagerduty.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/pagerduty-dark.svg"><img alt="PagerDuty" src="./assets/stack/pagerduty-light.svg" width="176"></picture></a>
+<a href="https://grafana.com/docs/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/grafana-dark.svg"><img alt="Grafana" src="./assets/stack/grafana-light.svg" width="176"></picture></a>
+<a href="https://prometheus.io/docs/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/prometheus-dark.svg"><img alt="Prometheus" src="./assets/stack/prometheus-light.svg" width="176"></picture></a>
 
 #### Governance and Compliance
 
-Controls that leave their own audit trail.
+<sub>Controls that leave their own audit trail.</sub>
 
-<a href="https://www.iso.org/standard/27001"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/iso-dark.svg"><img alt="ISO/IEC 27001" src="./assets/stack/iso-light.svg" width="200"></picture></a>
-<a href="https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/soc2-dark.svg"><img alt="SOC 2" src="./assets/stack/soc2-light.svg" width="200"></picture></a>
-<a href="https://www.pcisecuritystandards.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/pci-dark.svg"><img alt="PCI DSS v4.0" src="./assets/stack/pci-light.svg" width="200"></picture></a>
-<a href="https://www.nist.gov/cyberframework"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/nist-dark.svg"><img alt="NIST CSF" src="./assets/stack/nist-light.svg" width="200"></picture></a>
-<a href="https://www.cisecurity.org/cis-benchmarks"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/cis-dark.svg"><img alt="CIS Benchmarks" src="./assets/stack/cis-light.svg" width="200"></picture></a>
-<a href="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/gdpr-dark.svg"><img alt="UK GDPR" src="./assets/stack/gdpr-light.svg" width="200"></picture></a>
-<a href="https://drata.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/drata-dark.svg"><img alt="Drata" src="./assets/stack/drata-light.svg" width="200"></picture></a>
+<a href="https://www.iso.org/standard/27001"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/iso-dark.svg"><img alt="ISO/IEC 27001" src="./assets/stack/iso-light.svg" width="176"></picture></a>
+<a href="https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/soc2-dark.svg"><img alt="SOC 2" src="./assets/stack/soc2-light.svg" width="176"></picture></a>
+<a href="https://www.pcisecuritystandards.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/pci-dark.svg"><img alt="PCI DSS v4.0" src="./assets/stack/pci-light.svg" width="176"></picture></a>
+<a href="https://www.nist.gov/cyberframework"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/nist-dark.svg"><img alt="NIST CSF" src="./assets/stack/nist-light.svg" width="176"></picture></a>
+<a href="https://www.cisecurity.org/cis-benchmarks"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/cis-dark.svg"><img alt="CIS Benchmarks" src="./assets/stack/cis-light.svg" width="176"></picture></a>
+<a href="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/gdpr-dark.svg"><img alt="UK GDPR" src="./assets/stack/gdpr-light.svg" width="176"></picture></a>
+<a href="https://drata.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/drata-dark.svg"><img alt="Drata" src="./assets/stack/drata-light.svg" width="176"></picture></a>
 
 #### Programming and Automation
 
-The languages I automate security work in.
+<sub>The languages I automate security work in.</sub>
 
-<a href="https://docs.python.org/3/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/python-dark.svg"><img alt="Python" src="./assets/stack/python-light.svg" width="200"></picture></a>
-<a href="https://learn.microsoft.com/powershell/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/powershell-dark.svg"><img alt="PowerShell" src="./assets/stack/powershell-light.svg" width="200"></picture></a>
-<a href="https://www.gnu.org/software/bash/manual/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/bash-dark.svg"><img alt="Bash" src="./assets/stack/bash-light.svg" width="200"></picture></a>
-<a href="https://learn.microsoft.com/kusto/query/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/kql-dark.svg"><img alt="KQL" src="./assets/stack/kql-light.svg" width="200"></picture></a>
-<a href="https://www.typescriptlang.org/docs/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/typescript-dark.svg"><img alt="TypeScript" src="./assets/stack/typescript-light.svg" width="200"></picture></a>
-<a href="https://docs.n8n.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/n8n-dark.svg"><img alt="n8n" src="./assets/stack/n8n-light.svg" width="200"></picture></a>
+<a href="https://docs.python.org/3/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/python-dark.svg"><img alt="Python" src="./assets/stack/python-light.svg" width="176"></picture></a>
+<a href="https://learn.microsoft.com/powershell/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/powershell-dark.svg"><img alt="PowerShell" src="./assets/stack/powershell-light.svg" width="176"></picture></a>
+<a href="https://www.gnu.org/software/bash/manual/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/bash-dark.svg"><img alt="Bash" src="./assets/stack/bash-light.svg" width="176"></picture></a>
+<a href="https://learn.microsoft.com/kusto/query/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/kql-dark.svg"><img alt="KQL" src="./assets/stack/kql-light.svg" width="176"></picture></a>
+<a href="https://www.typescriptlang.org/docs/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/typescript-dark.svg"><img alt="TypeScript" src="./assets/stack/typescript-light.svg" width="176"></picture></a>
+<a href="https://docs.n8n.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/n8n-dark.svg"><img alt="n8n" src="./assets/stack/n8n-light.svg" width="176"></picture></a>
 
 #### Product Engineering
 
-What Invision Solutions and PayReckon are built, tested and shipped with.
+<sub>What Invision Solutions and PayReckon are built, tested and shipped with.</sub>
 
-<a href="https://nextjs.org/docs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/nextjs-dark.svg"><img alt="Next.js" src="./assets/stack/nextjs-light.svg" width="200"></picture></a>
-<a href="https://react.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/react-dark.svg"><img alt="React" src="./assets/stack/react-light.svg" width="200"></picture></a>
-<a href="https://tailwindcss.com/docs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/tailwind-dark.svg"><img alt="Tailwind CSS" src="./assets/stack/tailwind-light.svg" width="200"></picture></a>
-<a href="https://nodejs.org/docs/latest/api/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/node-dark.svg"><img alt="Node.js" src="./assets/stack/node-light.svg" width="200"></picture></a>
-<a href="https://vitest.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/vitest-dark.svg"><img alt="Vitest" src="./assets/stack/vitest-light.svg" width="200"></picture></a>
-<a href="https://playwright.dev/docs/intro"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/playwright-dark.svg"><img alt="Playwright" src="./assets/stack/playwright-light.svg" width="200"></picture></a>
-<a href="https://resend.com/docs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/resend-dark.svg"><img alt="Resend" src="./assets/stack/resend-light.svg" width="200"></picture></a>
+<a href="https://nextjs.org/docs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/nextjs-dark.svg"><img alt="Next.js" src="./assets/stack/nextjs-light.svg" width="176"></picture></a>
+<a href="https://react.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/react-dark.svg"><img alt="React" src="./assets/stack/react-light.svg" width="176"></picture></a>
+<a href="https://tailwindcss.com/docs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/tailwind-dark.svg"><img alt="Tailwind CSS" src="./assets/stack/tailwind-light.svg" width="176"></picture></a>
+<a href="https://nodejs.org/docs/latest/api/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/node-dark.svg"><img alt="Node.js" src="./assets/stack/node-light.svg" width="176"></picture></a>
+<a href="https://vitest.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/vitest-dark.svg"><img alt="Vitest" src="./assets/stack/vitest-light.svg" width="176"></picture></a>
+<a href="https://playwright.dev/docs/intro"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/playwright-dark.svg"><img alt="Playwright" src="./assets/stack/playwright-light.svg" width="176"></picture></a>
+<a href="https://resend.com/docs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/resend-dark.svg"><img alt="Resend" src="./assets/stack/resend-light.svg" width="176"></picture></a>
 
 <details>
 <summary><b>Where This List Comes From</b></summary>
@@ -273,8 +263,6 @@ Icons are from Simple Icons (CC0) and Devicon (MIT); marks belong to their owner
 
 <a href="https://www.invisionsolutions.co.uk">
   <picture>
-    <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/venture-invision-mobile-dark.svg">
-    <source media="(max-width: 767px)" srcset="./assets/venture-invision-mobile-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/venture-invision-dark.svg">
     <img alt="Invision Solutions: cybersecurity, DevSecOps and cloud consultancy. Built with Next.js, TypeScript, Tailwind CSS and Vercel. invisionsolutions.co.uk" src="./assets/venture-invision-light.svg" width="100%">
   </picture>
@@ -288,8 +276,6 @@ Icons are from Simple Icons (CC0) and Devicon (MIT); marks belong to their owner
 
 <a href="https://www.payreckon.co.uk">
   <picture>
-    <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/venture-payreckon-mobile-dark.svg">
-    <source media="(max-width: 767px)" srcset="./assets/venture-payreckon-mobile-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/venture-payreckon-dark.svg">
     <img alt="PayReckon: UK take-home pay calculators for IR35 and PAYE. Built with Next.js, TypeScript, Vitest and Vercel. payreckon.co.uk" src="./assets/venture-payreckon-light.svg" width="100%">
   </picture>
@@ -297,7 +283,7 @@ Icons are from Simple Icons (CC0) and Devicon (MIT); marks belong to their owner
 
 **[PayReckon](https://www.payreckon.co.uk)** compares take-home pay inside IR35 through an umbrella company, outside IR35 through a limited company, and in permanent employment on PAYE, for the tax years 2024/25 to 2026/27. It produces estimates for planning, not financial advice. How it works is under [Engineering](#engineering).
 
-Both codebases are private. The products are live at the links above.
+<sub>Both codebases are private. The products are live at the links above.</sub>
 
 <a name="engineering"></a>
 
@@ -308,8 +294,6 @@ Both codebases are private. The products are live at the links above.
 
 <a href="https://www.payreckon.co.uk/calculators">
   <picture>
-    <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/engine-mobile-dark.svg">
-    <source media="(max-width: 767px)" srcset="./assets/engine-mobile-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/engine-dark.svg">
     <img alt="Inside the PayReckon engine: three calculators (umbrella, limited company and PAYE) feed one shared tax engine for income tax, National Insurance, dividend tax and student loans. Rates are held one file per tax year, each citing gov.uk or gov.scot. The umbrella calculation's circular dependency is solved exactly." src="./assets/engine-light.svg" width="100%">
   </picture>
@@ -340,13 +324,11 @@ Both codebases are private. The products are live at the links above.
 For an engagement, the [contact page](https://www.invisionsolutions.co.uk/contact) reaches me directly. I'm also on [LinkedIn](https://www.linkedin.com/in/dblevi/), and so is [Invision Solutions](https://www.linkedin.com/company/invisionsolutionsltd/).
 
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/signature-mobile-dark.svg">
-  <source media="(max-width: 767px)" srcset="./assets/signature-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/signature-dark.svg">
   <img alt="A closing signature written as a policy file: trust never by default, verify explicitly every time, least privilege, assume breach. Signed Security Engineering, zerotrustdavid." src="./assets/signature-light.svg" width="100%">
 </picture>
 
-<p align="center"><a href="#top">Back to top</a></p>
+<p align="center"><sub><a href="#top">Back to top</a></sub></p>
 
 <details>
 <summary><b>How This Profile Is Built</b></summary>
@@ -354,12 +336,10 @@ For an engagement, the [contact page](https://www.invisionsolutions.co.uk/contac
 
 Every image here is an SVG generated by one script from a single set of design tokens, in a dark and a light version that GitHub picks to match your theme. The glass is drawn rather than simulated: each panel shows the scene behind it blurred and slightly magnified, with a refraction band at the edge, a tint, a specular sheen and a lit rim. The type is converted to outlines, so it renders the same everywhere.
 
-**Type and Screen Sizes.** Labels are set in a monospaced face, running text in a sans serif and titles in a serif, at the same sizes from one image to the next, chosen so the smallest text still reads at about 12 pixels in a desktop README column. On a screen up to 767 pixels wide, GitHub is offered a phone version of each wide image instead: the same content in a single column, with the type set larger and without the motion.
-
 **What Moves.** Signals travel along the hero's telemetry trace, the practice spine, the engagement steps, the PayReckon engine's connectors and the spokes of the technology ecosystem; the umbrella loop turns slowly; the contributions bars rise once when the page loads. The motion is CSS inside each image. Each image asks the browser to hold still when your system requests reduced motion; that works when an image is opened on its own, but browsers do not all pass the setting to pictures inside a page. Every image is complete without the motion.
 
 **What You Can Select.** The links, the navigation row, the hero, the venture cards, the practice map and process, the engine diagram, the contributions panel, and every entry in the technology directory each lead somewhere, and the disclosures like this one open and close. That is the extent of it: GitHub shows these images as pictures, so nothing inside an image responds to the pointer, and there are no hover effects or scripts on this page.
 
-**The One Moving Part Behind the Scenes.** A scheduled workflow in this repository reads GitHub's public contribution calendar once a week with the repository's own token, draws the bars and figures into frames made by the same script, a wide one and a phone one, and commits the images if they changed. It uses only the Python standard library and no third-party actions. Nothing on this page loads from an outside service.
+**The One Moving Part Behind the Scenes.** A scheduled workflow in this repository reads GitHub's public contribution calendar once a week with the repository's own token, draws the bars and figures into a frame made by the same script, and commits the two images if they changed. It uses only the Python standard library and no third-party actions. Nothing on this page loads from an outside service.
 
 </details>
