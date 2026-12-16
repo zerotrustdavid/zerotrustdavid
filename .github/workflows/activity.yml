@@ -39,7 +39,7 @@ jobs:
       - name: Commit if it changed
         working-directory: repo
         run: |
-          git add assets/activity-dark.svg assets/activity-light.svg assets/activity-mobile-dark.svg assets/activity-mobile-light.svg
+          git add assets/activity-dark.svg assets/activity-light.svg
           if git diff --cached --quiet; then echo "No change."; exit 0; fi
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Redraw the contributions panel"
           git push origin "HEAD:$GITHUB_REF_NAME"

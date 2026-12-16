@@ -4,9 +4,9 @@ contribution calendar.
 
 The glass frame and the letter shapes are made once by design/build.py in the
 profileassets repository and kept beside this script
-(activity-frame-*.svg and glyphs.json): a wide panel for larger screens and a
-phone panel. This script only adds the weekly bars and the figures to each, so
-it needs nothing beyond the Python standard library.
+(activity-frame-dark.svg, activity-frame-light.svg, glyphs.json). This script
+only adds the weekly bars and the figures, so it needs nothing beyond the
+Python standard library.
 
 Usage:
     python tools/activity.py LOGIN OUT_DIR             # reads GITHUB_TOKEN
@@ -92,9 +92,9 @@ def summarise(weeks):
     return weeks, totals, busiest
 
 
-def render(theme, weeks, totals, busiest, today, atlas, variant="wide"):
+def render(theme, weeks, totals, busiest, today, atlas):
     t = atlas["themes"][theme]
-    L = atlas["layouts"][variant]
+    L = atlas["layout"]
     x0, y0, x1, y1 = L["chart"]
     T = Type(atlas)
     n = len(totals)
@@ -123,24 +123,22 @@ def render(theme, weeks, totals, busiest, today, atlas, variant="wide"):
             g.append(f'<circle cx="{num(cx)}" cy="{num(y1 - 2)}" r="1.6" fill="{t["line"]}" fill-opacity="{num(min(t["line_op"] * 4, 0.6))}"/>')
         first = days[0]["date"]
         prev = weeks[i - 1][0]["date"] if i else None
-        my, msize, mgap = L["months"]
-        if (prev is None or prev[5:7] != first[5:7]) and cx - last_label > mgap:
-            g.append(T.draw(MONTHS[int(first[5:7]) - 1], msize, cx, my, t["text2"], 0.1, "middle"))
+        if (prev is None or prev[5:7] != first[5:7]) and cx - last_label > 44:
+            g.append(T.draw(MONTHS[int(first[5:7]) - 1], 14, cx, L["months_y"] + 1, t["text2"], 0.1, "middle"))
             last_label = cx
     total = sum(totals)
+    sx = L["stats_x"]
+    figures = [T.draw(f"{total:,}", 32, sx, 128, t["text"], -0.02),
+               T.draw(f"{max(totals):,}", 32, sx, 204, t["text"], -0.02)]
     if busiest:
         y, m = busiest[0].split("-")
         label = f"{MONTHS[int(m) - 1]} {y}"
     else:
         label = "NONE YET"
-    figures = []
-    for (fx, fy, fsize, anchor), val in zip(L["figures"], [f"{total:,}", f"{max(totals):,}", label]):
-        figures.append(T.draw(val, fsize, fx, fy, t["text"], -0.02 if val[0].isdigit() else 0.0, anchor))
+    figures.append(T.draw(label, 26, sx, 278, t["text"], 0.0))
     g.append(f'<g class="f">{"".join(figures)}</g>')
-    ux, uy, usize, uanchor = L["updated"]
-    g.append(T.draw(f"UPDATED {today.day} {MONTHS[today.month - 1]} {today.year}", usize, ux, uy, t["text2"], 0.12, uanchor))
-    suffix = "" if variant == "wide" else "-" + variant
-    with open(os.path.join(HERE, f"activity-frame{suffix}-{theme}.svg"), encoding="utf-8") as fh:
+    g.append(T.draw(f"UPDATED {today.day} {MONTHS[today.month - 1]} {today.year}", 14, x1, 80, t["text2"], 0.12, "end"))
+    with open(os.path.join(HERE, f"activity-frame-{theme}.svg"), encoding="utf-8") as fh:
         frame = fh.read()
     assert "<!--ACTIVITY-->" in frame
     return frame.replace("<!--ACTIVITY-->", "".join(g))
@@ -163,11 +161,9 @@ def main():
         raise SystemExit(f"expected 52 weeks, got {len(totals)}")
     today = dt.datetime.now(dt.timezone.utc).date()
     for theme in ("dark", "light"):
-        for variant in atlas["layouts"]:
-            svg = render(theme, weeks, totals, busiest, today, atlas, variant)
-            suffix = "" if variant == "wide" else "-" + variant
-            with open(os.path.join(out_dir, f"activity{suffix}-{theme}.svg"), "w", encoding="utf-8") as fh:
-                fh.write(svg)
+        svg = render(theme, weeks, totals, busiest, today, atlas)
+        with open(os.path.join(out_dir, f"activity-{theme}.svg"), "w", encoding="utf-8") as fh:
+            fh.write(svg)
     print(f"{sum(totals)} contributions, busiest week {max(totals)}, busiest month {busiest}")
 
 
