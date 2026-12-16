@@ -7,14 +7,14 @@
   </picture>
 </a>
 
-<p align="center">
+<h3 align="center">
   <a href="https://www.invisionsolutions.co.uk">invisionsolutions.co.uk</a> &nbsp;·&nbsp;
   <a href="https://www.payreckon.co.uk">payreckon.co.uk</a> &nbsp;·&nbsp;
-  <a href="https://www.invisionsolutions.co.uk/contact">Get in touch</a> &nbsp;·&nbsp;
+  <a href="https://www.invisionsolutions.co.uk/contact">Get in Touch</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/dblevi/">LinkedIn</a>
-</p>
+</h3>
 
-<p align="center"><sub><a href="#about">About</a> &nbsp;·&nbsp; <a href="#now">Now</a> &nbsp;·&nbsp; <a href="#practice">Practice</a> &nbsp;·&nbsp; <a href="#ecosystem">Ecosystem</a> &nbsp;·&nbsp; <a href="#ventures">Ventures</a> &nbsp;·&nbsp; <a href="#engineering">Engineering</a> &nbsp;·&nbsp; <a href="#connect">Connect</a></sub></p>
+<h4 align="center"><a href="#about">About</a> &nbsp;·&nbsp; <a href="#now">Now</a> &nbsp;·&nbsp; <a href="#practice">Practice</a> &nbsp;·&nbsp; <a href="#ecosystem">Ecosystem</a> &nbsp;·&nbsp; <a href="#ventures">Ventures</a> &nbsp;·&nbsp; <a href="#engineering">Engineering</a> &nbsp;·&nbsp; <a href="#connect">Connect</a></h4>
 
 <a name="about"></a>
 
