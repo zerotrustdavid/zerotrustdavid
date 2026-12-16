@@ -111,7 +111,7 @@ Each entry below links to that technology's own documentation.
 <!-- stack:start -->
 #### Cloud and Platforms
 
-<sub>Where the workloads run, and the platforms my own products are deployed on.</sub>
+Where the workloads run, and the platforms my own products are deployed on.
 
 <a href="https://docs.aws.amazon.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/aws-dark.svg"><img alt="AWS" src="./assets/stack/aws-light.svg" width="176"></picture></a>
 <a href="https://learn.microsoft.com/azure/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/azure-dark.svg"><img alt="Microsoft Azure" src="./assets/stack/azure-light.svg" width="176"></picture></a>
@@ -122,7 +122,7 @@ Each entry below links to that technology's own documentation.
 
 #### Identity and Access
 
-<sub>Who and what may reach a resource, verified every time.</sub>
+Who and what may reach a resource, verified every time.
 
 <a href="https://csrc.nist.gov/pubs/sp/800/207/final"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/zt-dark.svg"><img alt="Zero Trust" src="./assets/stack/zt-light.svg" width="176"></picture></a>
 <a href="https://learn.microsoft.com/entra/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/entra-dark.svg"><img alt="Microsoft Entra ID" src="./assets/stack/entra-light.svg" width="176"></picture></a>
@@ -133,7 +133,7 @@ Each entry below links to that technology's own documentation.
 
 #### DevSecOps and CI/CD
 
-<sub>Security gates in the pipeline, and infrastructure defined as code.</sub>
+Security gates in the pipeline, and infrastructure defined as code.
 
 <a href="https://docs.github.com/actions"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/actions-dark.svg"><img alt="GitHub Actions" src="./assets/stack/actions-light.svg" width="176"></picture></a>
 <a href="https://developer.hashicorp.com/terraform/docs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/terraform-dark.svg"><img alt="Terraform" src="./assets/stack/terraform-light.svg" width="176"></picture></a>
@@ -145,7 +145,7 @@ Each entry below links to that technology's own documentation.
 
 #### Detection and Observability
 
-<sub>SIEM content, endpoint telemetry and the signals behind them.</sub>
+SIEM content, endpoint telemetry and the signals behind them.
 
 <a href="https://learn.microsoft.com/azure/sentinel/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/sentinel-dark.svg"><img alt="Microsoft Sentinel" src="./assets/stack/sentinel-light.svg" width="176"></picture></a>
 <a href="https://docs.splunk.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/splunk-dark.svg"><img alt="Splunk" src="./assets/stack/splunk-light.svg" width="176"></picture></a>
@@ -159,7 +159,7 @@ Each entry below links to that technology's own documentation.
 
 #### Governance and Compliance
 
-<sub>Controls that leave their own audit trail.</sub>
+Controls that leave their own audit trail.
 
 <a href="https://www.iso.org/standard/27001"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/iso-dark.svg"><img alt="ISO/IEC 27001" src="./assets/stack/iso-light.svg" width="176"></picture></a>
 <a href="https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/soc2-dark.svg"><img alt="SOC 2" src="./assets/stack/soc2-light.svg" width="176"></picture></a>
@@ -171,7 +171,7 @@ Each entry below links to that technology's own documentation.
 
 #### Programming and Automation
 
-<sub>The languages I automate security work in.</sub>
+The languages I automate security work in.
 
 <a href="https://docs.python.org/3/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/python-dark.svg"><img alt="Python" src="./assets/stack/python-light.svg" width="176"></picture></a>
 <a href="https://learn.microsoft.com/powershell/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/powershell-dark.svg"><img alt="PowerShell" src="./assets/stack/powershell-light.svg" width="176"></picture></a>
@@ -182,7 +182,7 @@ Each entry below links to that technology's own documentation.
 
 #### Product Engineering
 
-<sub>What Invision Solutions and PayReckon are built, tested and shipped with.</sub>
+What Invision Solutions and PayReckon are built, tested and shipped with.
 
 <a href="https://nextjs.org/docs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/nextjs-dark.svg"><img alt="Next.js" src="./assets/stack/nextjs-light.svg" width="176"></picture></a>
 <a href="https://react.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/react-dark.svg"><img alt="React" src="./assets/stack/react-light.svg" width="176"></picture></a>
@@ -283,7 +283,7 @@ Icons are from Simple Icons (CC0) and Devicon (MIT); marks belong to their owner
 
 **[PayReckon](https://www.payreckon.co.uk)** compares take-home pay inside IR35 through an umbrella company, outside IR35 through a limited company, and in permanent employment on PAYE, for the tax years 2024/25 to 2026/27. It produces estimates for planning, not financial advice. How it works is under [Engineering](#engineering).
 
-<sub>Both codebases are private. The products are live at the links above.</sub>
+Both codebases are private. The products are live at the links above.
 
 <a name="engineering"></a>
 
@@ -328,7 +328,7 @@ For an engagement, the [contact page](https://www.invisionsolutions.co.uk/contac
   <img alt="A closing signature written as a policy file: trust never by default, verify explicitly every time, least privilege, assume breach. Signed Security Engineering, zerotrustdavid." src="./assets/signature-light.svg" width="100%">
 </picture>
 
-<p align="center"><sub><a href="#top">Back to top</a></sub></p>
+<p align="center"><a href="#top">Back to top</a></p>
 
 <details>
 <summary><b>How This Profile Is Built</b></summary>

@@ -124,7 +124,7 @@ def render(theme, weeks, totals, busiest, today, atlas):
         first = days[0]["date"]
         prev = weeks[i - 1][0]["date"] if i else None
         if (prev is None or prev[5:7] != first[5:7]) and cx - last_label > 44:
-            g.append(T.draw(MONTHS[int(first[5:7]) - 1], 11, cx, L["months_y"], t["text3"], 0.12, "middle"))
+            g.append(T.draw(MONTHS[int(first[5:7]) - 1], 14, cx, L["months_y"] + 1, t["text2"], 0.1, "middle"))
             last_label = cx
     total = sum(totals)
     sx = L["stats_x"]
@@ -137,7 +137,7 @@ def render(theme, weeks, totals, busiest, today, atlas):
         label = "NONE YET"
     figures.append(T.draw(label, 26, sx, 278, t["text"], 0.0))
     g.append(f'<g class="f">{"".join(figures)}</g>')
-    g.append(T.draw(f"UPDATED {today.day} {MONTHS[today.month - 1]} {today.year}", 11, x1, 80, t["text3"], 0.14, "end"))
+    g.append(T.draw(f"UPDATED {today.day} {MONTHS[today.month - 1]} {today.year}", 14, x1, 80, t["text2"], 0.12, "end"))
     with open(os.path.join(HERE, f"activity-frame-{theme}.svg"), encoding="utf-8") as fh:
         frame = fh.read()
     assert "<!--ACTIVITY-->" in frame
